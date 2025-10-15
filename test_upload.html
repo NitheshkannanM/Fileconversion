@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test PDF to Word</title>
+</head>
+<body style="padding:2rem; font-family:sans-serif;">
+  <h1>Test: PDF to Word Converter</h1>
+  <form action="http://127.0.0.1:5000/pdf-to-word" method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" accept=".pdf" required />
+    <br><br>
+    <button type="submit">Upload & Convert</button>
+  </form>
+</body>
+</html>
